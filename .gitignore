@@ -1,0 +1,16 @@
+# dependencies and builds
+node_modules/
+.next/
+out/
+
+# local environment files and credentials
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# logs and editor files
+*.log
+.DS_Store
+*.tsbuildinfo
+
